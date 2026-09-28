@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="https://img.icons8.com/color/100/000000/database.png" alt="Database Logo"/>
+  <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hospital/3D/hospital_3d.png" alt="Hospital Logo" width="120" />
   <h1>🏥 Healthcare Clinic Data Warehouse</h1>
   <p><i>An Enterprise-Grade ETL Pipeline and Analytics Solution</i></p>
 
@@ -131,3 +131,4 @@ Below are snapshots of the interactive business intelligence dashboards connecte
 <div align="center">
   <i>Developed by Sahas Hasaranga</i>
 </div>
+
