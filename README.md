@@ -52,3 +52,14 @@ The data warehouse supports comprehensive multidimensional analysis, implemented
 2. Initialize Schema: Execute cw-c/Script.sql in PostgreSQL to create the Star Schema.
 3. Load Data: Run cw-c/load_data.sql to populate the data warehouse.
 4. Run Analytics: Use cw-c/olap_queries.sql to extract business insights.
+
+## 📈 Metabase Dashboards
+Here are some of the key business intelligence dashboards generated from the Data Warehouse:
+
+![Dashboard 1](assets/image1.png)
+<br>
+![Dashboard 2](assets/image2.png)
+<br>
+![Dashboard 3](assets/image3.png)
+<br>
+![Dashboard 4](assets/image4.png)
